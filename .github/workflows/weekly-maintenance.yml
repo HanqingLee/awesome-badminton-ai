@@ -1,0 +1,45 @@
+name: Weekly Star Refresh & Link Health Check
+
+on:
+  schedule:
+    - cron: "0 4 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  maintain:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Refresh GitHub star snapshots & regenerate READMEs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/refresh-stars.mjs
+
+      - name: Validate schema, generated READMEs, and relative links
+        run: node scripts/validate.mjs
+
+      - name: Commit updated star counts if changed
+        run: |
+          if ! git diff --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/resources.json README*.md llms.txt
+            git commit -m "chore: refresh weekly GitHub star snapshots [skip ci]"
+            git push origin HEAD:refs/heads/main
+          else
+            echo "No star count changes to commit."
+          fi
+
+      - name: Verify live HTTP status of all curated URLs (alert-only)
+        continue-on-error: true
+        run: node scripts/verify-links.mjs

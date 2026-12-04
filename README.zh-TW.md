@@ -1,0 +1,168 @@
+<p align="center"><img src="assets/banner.svg" alt="Awesome Badminton AI Banner" width="100%"/></p>
+
+# Awesome Badminton AI（羽球 AI 技術開源索引）
+
+> 逐項完成一手官網與 GitHub／arXiv 核驗的羽球 AI 索引庫：涵蓋高速球追蹤模型（TrackNet／MonoTrack／WASB）、ShuttleSet 與 CoachAI 資料集、關鍵論文、智慧發球機與分析應用。
+
+**核驗基準日：2026-12-04 · 僅收錄一手官方來源 · CC BY 4.0（資料與文件）／ MIT（腳本、Schema 與 Skill）**
+
+[English](README.md) · [简体中文](README.zh-CN.md) · **繁體中文** · [日本語](README.ja.md) · [Español](README.es.md) · [한국어](README.ko.md)
+
+## 目錄導覽
+
+- [1. 消費級羽球 AI 應用與影片復盤工具](#consumer-apps) (7)
+- [2. 智慧球場、智慧發球機與開源硬體感測器](#smart-courts-hardware) (10)
+- [3. 開源羽球追蹤與球場關鍵點校正（CV 模型與管線）](#shuttlecock-tracking-cv) (13)
+- [4. 動作姿態分析、擊球幀偵測與戰術模擬器](#pose-coaching-simulators) (12)
+- [5. 開源資料集與評測基準](#datasets-benchmarks) (4)
+- [6. 代表性學術論文與技術里程碑](#papers) (14)
+- [7. 戰術教學站與小球圈開源姊妹生態](#analytics-ecosystem) (5)
+
+## 工程架構與選型指南
+
+- [單目羽球電腦視覺（CV）追蹤管線架構](docs/badminton-cv-pipeline-architecture.md)
+- [消費級羽球 AI 應用與發球機選型指南](docs/badminton-ai-selection-guide.md)
+- [羽球開源資料集與評測基準手冊](docs/shuttlecock-datasets-and-benchmarks.md)
+- [AI Agent 檢索技能（badminton-ai-researcher）](skills/badminton-ai-researcher/SKILL.md)
+
+## 小球圈（Spherely）羽球專區與開源矩陣
+
+- [小球圈 App 羽球 AI 剪輯專頁（繁中版）](https://www.playspherely.com/zh-hant/badminton/app/)
+- [羽球場架設與自動回合剪輯指南](https://www.playspherely.com/zh-hant/badminton/auto-editing/)
+- [標準羽球場地尺寸圖解指南](https://www.playspherely.com/zh-hant/badminton/court-dimensions/)
+- [姊妹儲存庫：Spherely/awesome-tennis-ai](https://github.com/Spherely/awesome-tennis-ai)
+- [姊妹儲存庫：Spherely/awesome-tennis-tactics](https://github.com/Spherely/awesome-tennis-tactics)
+
+---
+
+<a id="consumer-apps"></a>
+
+## 1. 消費級羽球 AI 應用與影片復盤工具
+
+涵蓋多拍回合自動去等待剪輯、動作姿勢回饋與逐格生物力學標註的行動端與桌面軟體。
+
+| 資源名稱 | 類型 | 授權／模式 | 星標／編號 | 核心摘要 |
+| :--- | :--- | :--- | :--- | :--- |
+| [Spherely](https://www.playspherely.com/badminton/app/) | `mobile-app` | freemium · Proprietary | — | Cross-platform iOS and Android racket-sports video app for automatic rally dead-time editing, AI swing feedback, and training logs. |
+| [GoSmash](https://gosmash.app/) | `mobile-app` | freemium · Proprietary | — | Badminton match and training companion app designed for recording sessions, tracking stats, and reviewing rally highlights. |
+| [SportsReflector](https://sportsreflector.com/) | `mobile-app` | freemium · Proprietary | — | AI badminton motion and form feedback app analyzing player posture, stroke mechanics, and movement efficiency from court video. |
+| [ShuttleCoach](https://play.google.com/store/apps/details?id=com.shuttleai.shuttle_ai) | `mobile-app` | freemium · Proprietary | — | Mobile AI badminton trainer evaluating recorded match or drill footage to classify strokes, map movement, and generate drill feedback. |
+| [OnForm](https://onform.com/) | `mobile-app` | freemium · Proprietary | — | Multi-sport video coaching app with skeleton overlays, slow-motion side-by-side swing comparison, auto-clipping, and coach messaging. |
+| [Kinovea](https://www.kinovea.org/) | `desktop-tool` | open-source · GPL-2.0 | — | Free open-source 2D biomechanics software used by badminton coaches for high-speed frame scrubbing, elbow/wrist angle markup, and chronometry. |
+| [Dartfish](https://www.dartfish.com/) | `desktop-tool` | commercial · Proprietary | — | Commercial video analysis and live tagging suite used by national badminton federations for stroke overlays and tactical playlists. |
+
+<a id="smart-courts-hardware"></a>
+
+## 2. 智慧球場、智慧發球機與開源硬體感測器
+
+收錄場端鷹眼即時回放系統、商用／開源 DIY 羽球發球機與穿線／IMU 硬體專案。
+
+| 資源名稱 | 類型 | 授權／模式 | 星標／編號 | 核心摘要 |
+| :--- | :--- | :--- | :--- | :--- |
+| [Hawk-Eye Innovations](https://www.hawkeyeinnovations.com/) | `smart-court` | commercial · Proprietary | — | High-frame-rate multi-camera optical tracking platform powering BWF Instant Review System line challenges and 3D shuttle replays. |
+| [PlaySight SmartCourt](https://playsight.com/) | `smart-court` | commercial · Proprietary | — | Multi-angle connected court infrastructure supporting multi-sport automated capture, livestreaming, and match video review. |
+| [Siboasi](https://www.siboasi.com/) | `shuttle-launcher` | hardware · Proprietary | — | Intelligent badminton shuttlecock launcher line with programmable multi-point court trajectories, random oscillation, and remote/app control. |
+| [DKsportbot](https://www.dksportbot.com/hot-selling-badminton-shuttlecock-launcher-s3025.html) | `shuttle-launcher` | hardware · Proprietary | — | Automated badminton shuttle feeder series supporting adjustable elevation, crosscourt/smash feeding modes, and programmable footwork drills. |
+| [ADIBO](https://www.adibo.com/) | `shuttle-launcher` | hardware · Proprietary | — | Badminton court training equipment manufacturer building automated shuttle feeders for solo multi-shuttle repetition drills. |
+| [206cc/PicoBETH](https://github.com/206cc/PicoBETH) | `sensor-hardware` | open-source · MIT-style / Custom | 92★ | Open-source Raspberry Pi Pico electronic stringing tension head firmware and hardware controller built specifically for badminton rackets. |
+| [TheSinc/BadmintonAce](https://github.com/TheSinc/BadmintonAce) | `shuttle-launcher` | open-source · MIT | 30★ | Open-source multi-axis robotic shuttlecock launcher mechatronics design and control codebase. |
+| [xeonqq/SpeedyBirdie](https://github.com/xeonqq/SpeedyBirdie) | `shuttle-launcher` | open-source · Unspecified | 20★ | ESP8266 firmware and 3D-printable hardware for a DIY mobile-web-controlled badminton shuttlecock feeding machine. |
+| [Hackaday Automated Shuttle Launcher](https://hackaday.com/2023/09/29/hackaday-prize-2023-automated-shuttle-launcher-enables-solo-badminton-practice/) | `shuttle-launcher` | open-source · Open Hardware | — | Hackaday Prize DIY brushless-motor and ESP32 shuttlecock launcher documented with web-app cadence controls for solo practice. |
+| [Hackster RSL10 Smart Badminton ML](https://www.hackster.io/ankurverma608/introducing-smart-badminton-for-summer-games-d219c0) | `sensor-hardware` | open-source · Open Hardware Tutorial | — | Edge IMU microcontroller and TinyML reference build classifying badminton strokes directly from handle-mounted motion sensors. |
+
+<a id="shuttlecock-tracking-cv"></a>
+
+## 3. 開源羽球追蹤與球場關鍵點校正（CV 模型與管線）
+
+涵蓋 TrackNet 系列（TF2／PyTorch／V3／V4／V5）、WASB-SBDT、CourtKeyNet 與 Good-Badminton。
+
+| 資源名稱 | 類型 | 授權／模式 | 星標／編號 | 核心摘要 |
+| :--- | :--- | :--- | :--- | :--- |
+| [yo-WASSUP/Good-Badminton](https://github.com/yo-WASSUP/Good-Badminton) | `cv-pipeline` | open-source · Apache-2.0 | 1206★ | Open-source AI badminton Hawk-Eye analysis system combining shuttlecock tracking, court line geometry, and shot classification. |
+| [qaz812345/TrackNetV3](https://github.com/qaz812345/TrackNetV3) | `cv-model` | open-source · MIT-style / Custom | 342★ | Official TrackNetV3 shuttlecock tracking model using background estimation frames, mixup augmentations, and trajectory rectification. |
+| [Chang-Chia-Chi/TrackNet-Badminton-Tracking-tensorflow2](https://github.com/Chang-Chia-Chi/TrackNet-Badminton-Tracking-tensorflow2) | `cv-model` | open-source · MIT | 258★ | Clean TensorFlow 2 TrackNetV2 badminton shuttlecock tracking repository widely referenced for fast broadcast heatmap inference. |
+| [nttcom/WASB-SBDT](https://github.com/nttcom/WASB-SBDT) | `cv-model` | open-source · MIT | 213★ | Official BMVC 2023 high-resolution sports ball/shuttlecock tracking baseline benchmarked explicitly on badminton alongside four ball sports. |
+| [alenzenx/TrackNetV3](https://github.com/alenzenx/TrackNetV3) | `cv-model` | open-source · MIT | 166★ | Attention-enhanced TrackNet variant applying CBAM spatial-channel attention modules to improve high-speed shuttle localization. |
+| [TrackNetV4/TrackNetV4](https://github.com/TrackNetV4/TrackNetV4) | `cv-model` | open-source · MIT | 119★ | Official TrackNetV4 codebase fusing learnable motion-attention maps with frame differencing for rapid blurred shuttlecocks. |
+| [ToanNguyenKhanh/Badminton-Analysis](https://github.com/ToanNguyenKhanh/Badminton-Analysis) | `cv-pipeline` | open-source · MIT | 68★ | MIT-licensed end-to-end badminton computer vision pipeline combining TrackNet shuttle detection and player tracking. |
+| [ChgygLin/TrackNetV2-pytorch](https://github.com/ChgygLin/TrackNetV2-pytorch) | `cv-model` | open-source · Unspecified | 63★ | PyTorch port of TrackNetV2 supporting lightweight NCNN C++ edge deployment for real-time shuttle tracking. |
+| [ZSHYC/BadmintonTrackNet](https://github.com/ZSHYC/BadmintonTrackNet) | `cv-pipeline` | open-source · MIT | 45★ | TrackNetV3-based badminton shuttle tracking and match event analysis workflow in PyTorch. |
+| [AnInsomniacy/tracknet-series-pytorch](https://github.com/AnInsomniacy/tracknet-series-pytorch) | `cv-model` | open-source · Unspecified | 42★ | Unified PyTorch implementation of TrackNet family models with pretrained weights for fast small-object sports video. |
+| [adithyanraj03/CourtKeyNet](https://github.com/adithyanraj03/CourtKeyNet) | `cv-model` | open-source · MIT | 10★ | MIT-licensed badminton court keypoint detector utilizing octave features, polar transform attention, and geometric consistency checks. |
+| [JWM0203/RallyLive](https://github.com/JWM0203/RallyLive) | `cv-pipeline` | open-source · Apache-2.0 | 5★ | Real-time venue and OBS stream badminton pipeline extracting player pose, shuttle trajectory, court homography, and rally stats. |
+| [gino6178/TrackNetV5](https://github.com/gino6178/TrackNetV5) | `cv-model` | open-source · Unspecified | 2★ | PyTorch implementation exploring TrackNetV5 motion prompts and spatiotemporal attentive fusion for badminton shuttlecock tracking. |
+
+<a id="pose-coaching-simulators"></a>
+
+## 4. 動作姿態分析、擊球幀偵測與戰術模擬器
+
+包含交大 CoachAI 生態、ShuttleNet 球路預測、CoachAI+ 強化學習對手環境與姿態分析專案。
+
+| 資源名稱 | 類型 | 授權／模式 | 星標／編號 | 核心摘要 |
+| :--- | :--- | :--- | :--- | :--- |
+| [wywyWang/CoachAI-Projects](https://github.com/wywyWang/CoachAI-Projects) | `cv-pipeline` | open-source · MIT | 296★ | Official NYCU CoachAI hub hosting ShuttleSet datasets, ShuttleNet, DyMF movement forecasting, and CoachAI challenge baselines. |
+| [waylean/shuttleposereview](https://github.com/waylean/shuttleposereview) | `cv-pipeline` | open-source · Unspecified | 158★ | Badminton stroke and footwork motion review application built around pose estimation overlays for enthusiast self-critique. |
+| [deepaktalwardt/badminton-pose-analysis](https://github.com/deepaktalwardt/badminton-pose-analysis) | `cv-pipeline` | open-source · Unspecified | 134★ | 2D skeletal pose comparison and coaching feedback prototype evaluating joint angles in recorded badminton strokes. |
+| [nethra8902/Badminton-Sport-Analysis-Computer-Vision](https://github.com/nethra8902/Badminton-Sport-Analysis-Computer-Vision) | `cv-pipeline` | open-source · Unspecified | 36★ | Match video pipeline counting player hits, detecting out-of-bounds landings, and logging rally boundaries from singles footage. |
+| [wywyWang/ShuttleNet](https://github.com/wywyWang/ShuttleNet) | `cv-model` | open-source · MIT | 35★ | Official AAAI Transformer codebase modeling rally progress and player styles to predict upcoming badminton shot types and regions. |
+| [wish44165/A-New-Perspective-for-Shuttlecock-Hitting-Event-Detection](https://github.com/wish44165/A-New-Perspective-for-Shuttlecock-Hitting-Event-Detection) | `cv-model` | open-source · Unspecified | 33★ | IJCAI IT4PSS award-winning hitting-event and player-hitting frame detector designed for monocular CoachAI badminton challenges. |
+| [shiyemin/shuttleNet](https://github.com/shiyemin/shuttleNet) | `cv-model` | open-source · GPL-3.0 | 31★ | Standalone GPL-3.0 PyTorch training implementation of ShuttleNet for badminton tactical rally turn prediction. |
+| [KuangDW/CoachAI-Plus](https://github.com/KuangDW/CoachAI-Plus) | `simulator` | open-source · Unspecified | 30★ | Interactive reinforcement-learning badminton match simulator training opponent agents against historical CoachAI rally distributions. |
+| [KiranYelisetti/badminton-ai-analysis](https://github.com/KiranYelisetti/badminton-ai-analysis) | `cv-pipeline` | open-source · MIT | 18★ | Phone-camera computer vision pipeline performing badminton rule validation, server positioning tracking, and automated rally scoring. |
+| [amramer/Badminton-visionAI](https://github.com/amramer/Badminton-visionAI) | `cv-pipeline` | open-source · Custom / Research | 15★ | Modular badminton analytics dashboard coupling YOLOv8 player tracking, TrackNet shuttle paths, court homography, and shot labeling. |
+| [cxxmarvinbest/Badminton-Tracking-And-Posture-Estimation--YOLOv11](https://github.com/cxxmarvinbest/Badminton-Tracking-And-Posture-Estimation--YOLOv11) | `cv-pipeline` | open-source · Unspecified | 9★ | YOLOv11 pipeline measuring badminton athlete court distance covered, shuttle positions, and posture skeletons from match footage. |
+| [161seconds/shuttle-flux](https://github.com/161seconds/shuttle-flux) | `cv-pipeline` | open-source · MIT | 1★ | Open-source analytics suite delivering rally segmentation, movement heatmaps, 2D court projection, and shuttle trajectory charts. |
+
+<a id="datasets-benchmarks"></a>
+
+## 5. 開源資料集與評測基準
+
+收錄 ShuttleSet 單打逐拍資料集、DShuttleNet 雙打協作基準與 F3Set 細粒度動作集。
+
+| 資源名稱 | 類型 | 授權／模式 | 星標／編號 | 核心摘要 |
+| :--- | :--- | :--- | :--- | :--- |
+| [ShuttleSet: Human-Annotated Stroke-Level Singles Dataset](https://arxiv.org/abs/2306.04948) | `dataset` | open-source · Academic Research | arXiv:2306.04948 | Flagship open badminton singles dataset containing tens of thousands of stroke-level annotations (shot type, landing zone, rally turn). |
+| [DShuttleNet: Badminton Doubles Coordination Dataset](https://arxiv.org/abs/2610.14016) | `dataset` | open-source · Academic Research | arXiv:2610.14016 | Dedicated doubles badminton dataset modeling 4-player court formations, rotation coordination, and causal tactical interaction metrics. |
+| [F3Set/F3Set](https://github.com/F3Set/F3Set) | `benchmark` | open-source · Academic Research | 24★ | ICLR 2025 fast, frequent, fine-grained sports video event benchmark supporting sub-second racket action sequence spotting. |
+| [Lushenwar/badminton-shot-prediction](https://github.com/Lushenwar/badminton-shot-prediction) | `benchmark` | open-source · Unspecified | 1★ | Transformer benchmark built on ShuttleSet predicting next shot category, landing depth, and court side overlaid on held-out video. |
+
+<a id="papers"></a>
+
+## 6. 代表性學術論文與技術里程碑
+
+聚焦高速羽球熱圖追蹤、MonoTrack 單目 3D 軌跡重建、CoachAI／DyMF 預測模型與機器人接發視覺。
+
+| 資源名稱 | 類型 | 授權／模式 | 星標／編號 | 核心摘要 |
+| :--- | :--- | :--- | :--- | :--- |
+| [TrackNet: A Deep Learning Network for Tracking High-speed and Tiny Objects in Sports Applications](https://arxiv.org/abs/1907.03698) | `paper` | open-source · Open-Access Paper | arXiv:1907.03698 | Foundational multi-frame heatmap detection architecture enabling single-camera tracking of tiny blurred tennis and badminton trajectories. |
+| [CoachAI: A Project for Microscopic Badminton Match Data Collection and Tactical Analysis](https://arxiv.org/abs/1907.12888) | `paper` | open-source · Open-Access Paper | arXiv:1907.12888 | Introduces the NYCU CoachAI project pipeline converting broadcast badminton matches into structured microscopic stroke and court datasets. |
+| [ShuttleNet: Position-aware Fusion of Rally Progress and Player Styles for Stroke Forecasting in Badminton](https://arxiv.org/abs/2112.01044) | `paper` | open-source · Open-Access Paper | arXiv:2112.01044 | AAAI Transformer architecture combining player-style representations and rally turn order to forecast upcoming badminton shots. |
+| [MonoTrack: Shuttle Trajectory Reconstruction from Monocular Badminton Video](https://arxiv.org/abs/2204.01899) | `paper` | open-source · Open-Access Paper | arXiv:2204.01899 | CVPRW pipeline reconstructing physical 3D shuttlecock arcs, hit frames, and player court positions from single-camera broadcast matches. |
+| [Where Will Players Move Next? Dynamic Graphs and Hierarchical Fusion for Movement Forecasting in Badminton (DyMF)](https://arxiv.org/abs/2211.12217) | `paper` | open-source · Open-Access Paper | arXiv:2211.12217 | Dynamic graph neural model jointly predicting opponent recovery positions and upcoming return strokes during singles rallies. |
+| [TrackNetV3: Enhancing ShuttleCock Tracking with Augmentations and Trajectory Rectification](https://people.cs.nycu.edu.tw/~yushuen/data/TrackNetV3.pdf) | `paper` | open-source · Open-Access Paper | 2023 | ACM Multimedia Asia paper designed specifically for badminton, adding background estimation and masked trajectory repair under occlusion. |
+| [Benchmarking Stroke Forecasting with Stroke-Level Badminton Dataset](https://arxiv.org/abs/2306.15664) | `paper` | open-source · Open-Access Paper | arXiv:2306.15664 | Presents ShuttleSet22 benchmark protocols and standardized evaluation splits for CoachAI stroke forecasting models. |
+| [An All Deep System for Badminton Game Analysis](https://arxiv.org/abs/2308.12645) | `paper` | open-source · Open-Access Paper | arXiv:2308.12645 | Multi-task deep learning CoachAI Challenge system solving shuttle tracking, hitting frame spotting, and landing point localization. |
+| [Widely Applicable Strong Baseline for Sports Ball Detection and Tracking (WASB-SBDT)](https://arxiv.org/abs/2311.05237) | `paper` | open-source · Open-Access Paper | arXiv:2311.05237 | BMVC 2023 high-resolution HRNet-style detector evaluated across badminton shuttlecocks and four other fast sports objects. |
+| [TrackNetV4: Enhancing Fast Sports Object Tracking with Motion Attention Maps](https://arxiv.org/abs/2409.14543) | `paper` | open-source · Open-Access Paper | arXiv:2409.14543 | Adds learnable frame-difference motion attention fusion onto TrackNetV2/V3 backbones to recover fast smashes and low-contrast shuttles. |
+| [YO-CSA-T: A Real-time Badminton Tracking System Utilizing YOLO Based on Contextual and Spatial Attention](https://arxiv.org/abs/2501.06472) | `paper` | open-source · Open-Access Paper | arXiv:2501.06472 | Contextual and spatial attention YOLO tracker achieving low-latency 3D shuttlecock trajectory prediction for robotic badminton interception. |
+| [RacketVision: A Multiple Racket Sports Benchmark for Unified Ball and Racket Analysis](https://arxiv.org/abs/2511.17045) | `paper` | open-source · Open-Access Paper | arXiv:2511.17045 | Multi-sport benchmark evaluating joint racket/shuttle localization and multi-frame TrackNet variants across badminton and tennis. |
+| [TrackNetV5: Residual-Driven Spatio-Temporal Refinement and Motion Direction Decoupling for Fast Object Tracking](https://arxiv.org/abs/2512.02789) | `paper` | open-source · Open-Access Paper | arXiv:2512.02789 | Separates motion polarity cues via MDD and refines predictions with R-STR transformers to reduce occlusion drop-outs in fast rallies. |
+| [One-Shot Badminton Shuttle Detection for Mobile Robots](https://arxiv.org/abs/2603.06691) | `paper` | open-source · Open-Access Paper | arXiv:2603.06691 | Targets moving, egocentric robot camera viewpoints to detect and recover shuttles across unpredictable indoor backgrounds. |
+
+<a id="analytics-ecosystem"></a>
+
+## 7. 戰術教學站與小球圈開源姊妹生態
+
+公開羽球戰術知識庫、自動計分專案、球場架設指南與配套網球 AI／戰術開源庫。
+
+| 資源名稱 | 類型 | 授權／模式 | 星標／編號 | 核心摘要 |
+| :--- | :--- | :--- | :--- | :--- |
+| [BadmintonBible](https://www.badmintonbible.com/) | `open-companion` | free · Public Educational Resource | — | Comprehensive public badminton tactics, singles/doubles positioning, grips, and footwork curriculum by Mike Hopley. |
+| [harikantbajaj/badminton-scoring](https://github.com/harikantbajaj/badminton-scoring) | `cv-pipeline` | open-source · Unspecified | 0★ | Computer-vision automated badminton scoring pipeline combining YOLO player localization, shuttle tracking, and boundary logic. |
+| [Spherely Badminton Auto-Editing Guide](https://www.playspherely.com/badminton/auto-editing/) | `open-companion` | free · Public Educational Guide | — | Practical court-filming angle and dead-time trimming workflow guide covering tripod heights behind badminton baselines. |
+| [Spherely/awesome-tennis-ai](https://github.com/Spherely/awesome-tennis-ai) | `open-companion` | open-source · CC-BY-4.0 / MIT | 0★ | Companion open registry cataloging 70 verified Tennis AI CV models, datasets, smart courts, ball machines, and coaching apps. |
+| [Spherely/awesome-tennis-tactics](https://github.com/Spherely/awesome-tennis-tactics) | `open-companion` | open-source · CC-BY-4.0 / MIT | 0★ | Companion open-source singles & doubles tactics library with vector court SVG diagrams, playbooks, and 3D motion-capture replays. |
+
+## 貢獻與事實核驗原則
+
+全部網址均指向官方網站、GitHub 原始碼或公開論文頁面。歡迎透過 [CONTRIBUTING.md](CONTRIBUTING.md) 提交補充。

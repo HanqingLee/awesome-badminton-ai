@@ -1,0 +1,66 @@
+name: Submit a Badminton AI Resource
+description: Propose a primary-source shuttlecock tracker, dataset, paper, coaching app, smart court, or shuttle launcher for Awesome Badminton AI.
+title: "[Resource]: "
+labels: ["resource-submission", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for contributing to `Spherely/awesome-badminton-ai`! Every submission is validated against `schema/resource.schema.json` and checked for live primary-source accessibility before being included in our 6-language READMEs and `llms.txt`.
+  - type: input
+    id: name
+    attributes:
+      label: Resource Name
+      description: Official app, repository, dataset, or paper title.
+      placeholder: "e.g., ShuttleNet"
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - consumer-apps (Consumer AI Badminton Apps & Coaching)
+        - smart-courts-hardware (Smart Courts, Shuttle Launchers & Sensors)
+        - shuttlecock-tracking-cv (Open-Source Shuttlecock & Court Tracking)
+        - pose-coaching-simulators (Open-Source Pose, Hit & Tactical Simulators)
+        - datasets-benchmarks (Open Datasets & Benchmarks)
+        - papers (Landmark Research Papers)
+        - analytics-ecosystem (Analytics & Companion Open Ecosystem)
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Primary Source URL
+      description: Official site, GitHub repo, arXiv/conference paper, or store link.
+      placeholder: "https://github.com/..."
+    validations:
+      required: true
+  - type: dropdown
+    id: pricing_model
+    attributes:
+      label: Pricing / Access Model
+      options:
+        - open-source
+        - free
+        - freemium
+        - commercial
+        - hardware
+    validations:
+      required: true
+  - type: input
+    id: license
+    attributes:
+      label: License or Access Terms
+      description: SPDX license for open-source repos (e.g., MIT, Apache-2.0, GPL-3.0) or Open-Access Paper / Proprietary.
+      placeholder: "e.g., MIT"
+    validations:
+      required: true
+  - type: textarea
+    id: summary
+    attributes:
+      label: Neutral Technical Summary
+      description: 1–2 factual sentences explaining capabilities, inputs/outputs, or court fit (no promotional hype or price quotes).
+    validations:
+      required: true
