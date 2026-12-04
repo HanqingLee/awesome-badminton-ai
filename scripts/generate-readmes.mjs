@@ -27,7 +27,7 @@ export function renderReadme(data, locale) {
   ).join(" · ");
 
   const lines = [
-    `<p align="center"><img src="assets/banner.svg" alt="Awesome Badminton AI Banner" width="100%"/></p>`,
+    `<p align="center"><img src="assets/banner.png" alt="Awesome Badminton AI Banner" width="100%"/></p>`,
     "",
     `# ${ui.title}`,
     "",

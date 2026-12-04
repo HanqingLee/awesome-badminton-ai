@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.svg" alt="Awesome Badminton AI Banner" width="100%"/></p>
+<p align="center"><img src="assets/banner.png" alt="Awesome Badminton AI Banner" width="100%"/></p>
 
 # Awesome Badminton AI（羽毛球 AI 全景开源索引）
 
