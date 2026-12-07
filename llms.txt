@@ -2,7 +2,7 @@
 
 > Source-verified registry of badminton AI: shuttlecock tracking models, CoachAI & ShuttleSet datasets, landmark papers, smart shuttle launchers, and coaching apps.
 
-- Updated: 2026-12-04
+- Updated: 2026-12-07
 - Registry Count: 65 verified resources across 7 categories
 - Data & Docs License: CC BY 4.0
 - Schema, Scripts & Skill License: MIT

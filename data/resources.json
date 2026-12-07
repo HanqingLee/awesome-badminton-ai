@@ -1,14 +1,42 @@
 {
   "version": "1.0.0",
-  "updatedAt": "2026-12-04",
+  "updatedAt": "2026-12-07",
   "categories": [
-    { "id": "consumer-apps", "slug": "consumer-ai-badminton-apps", "order": 1 },
-    { "id": "smart-courts-hardware", "slug": "smart-courts-launchers-sensors", "order": 2 },
-    { "id": "shuttlecock-tracking-cv", "slug": "open-source-shuttlecock-tracking", "order": 3 },
-    { "id": "pose-coaching-simulators", "slug": "pose-hit-detection-and-simulators", "order": 4 },
-    { "id": "datasets-benchmarks", "slug": "open-datasets-and-benchmarks", "order": 5 },
-    { "id": "papers", "slug": "landmark-research-papers", "order": 6 },
-    { "id": "analytics-ecosystem", "slug": "analytics-and-open-companions", "order": 7 }
+    {
+      "id": "consumer-apps",
+      "slug": "consumer-ai-badminton-apps",
+      "order": 1
+    },
+    {
+      "id": "smart-courts-hardware",
+      "slug": "smart-courts-launchers-sensors",
+      "order": 2
+    },
+    {
+      "id": "shuttlecock-tracking-cv",
+      "slug": "open-source-shuttlecock-tracking",
+      "order": 3
+    },
+    {
+      "id": "pose-coaching-simulators",
+      "slug": "pose-hit-detection-and-simulators",
+      "order": 4
+    },
+    {
+      "id": "datasets-benchmarks",
+      "slug": "open-datasets-and-benchmarks",
+      "order": 5
+    },
+    {
+      "id": "papers",
+      "slug": "landmark-research-papers",
+      "order": 6
+    },
+    {
+      "id": "analytics-ecosystem",
+      "slug": "analytics-and-open-companions",
+      "order": 7
+    }
   ],
   "resources": [
     {
@@ -19,7 +47,10 @@
       "type": "mobile-app",
       "pricingModel": "freemium",
       "license": "Proprietary",
-      "platforms": ["iOS", "Android"],
+      "platforms": [
+        "iOS",
+        "Android"
+      ],
       "verifiedAt": "2026-12-04",
       "summary": "Cross-platform iOS and Android racket-sports video app for automatic rally dead-time editing, AI swing feedback, and training logs."
     },
@@ -31,7 +62,10 @@
       "type": "mobile-app",
       "pricingModel": "freemium",
       "license": "Proprietary",
-      "platforms": ["iOS", "Android"],
+      "platforms": [
+        "iOS",
+        "Android"
+      ],
       "verifiedAt": "2026-12-04",
       "summary": "Badminton match and training companion app designed for recording sessions, tracking stats, and reviewing rally highlights."
     },
@@ -43,7 +77,10 @@
       "type": "mobile-app",
       "pricingModel": "freemium",
       "license": "Proprietary",
-      "platforms": ["iOS", "Android"],
+      "platforms": [
+        "iOS",
+        "Android"
+      ],
       "verifiedAt": "2026-12-04",
       "summary": "AI badminton motion and form feedback app analyzing player posture, stroke mechanics, and movement efficiency from court video."
     },
@@ -55,7 +92,9 @@
       "type": "mobile-app",
       "pricingModel": "freemium",
       "license": "Proprietary",
-      "platforms": ["Android"],
+      "platforms": [
+        "Android"
+      ],
       "verifiedAt": "2026-12-04",
       "summary": "Mobile AI badminton trainer evaluating recorded match or drill footage to classify strokes, map movement, and generate drill feedback."
     },
@@ -67,7 +106,10 @@
       "type": "mobile-app",
       "pricingModel": "freemium",
       "license": "Proprietary",
-      "platforms": ["iOS", "Android"],
+      "platforms": [
+        "iOS",
+        "Android"
+      ],
       "verifiedAt": "2026-12-04",
       "summary": "Multi-sport video coaching app with skeleton overlays, slow-motion side-by-side swing comparison, auto-clipping, and coach messaging."
     },
@@ -79,7 +121,9 @@
       "type": "desktop-tool",
       "pricingModel": "open-source",
       "license": "GPL-2.0",
-      "platforms": ["Windows"],
+      "platforms": [
+        "Windows"
+      ],
       "verifiedAt": "2026-12-04",
       "summary": "Free open-source 2D biomechanics software used by badminton coaches for high-speed frame scrubbing, elbow/wrist angle markup, and chronometry."
     },
@@ -91,7 +135,11 @@
       "type": "desktop-tool",
       "pricingModel": "commercial",
       "license": "Proprietary",
-      "platforms": ["Windows", "iOS", "Web"],
+      "platforms": [
+        "Windows",
+        "iOS",
+        "Web"
+      ],
       "verifiedAt": "2026-12-04",
       "summary": "Commercial video analysis and live tagging suite used by national badminton federations for stroke overlays and tactical playlists."
     },
@@ -185,8 +233,8 @@
       "pricingModel": "open-source",
       "license": "Unspecified",
       "githubRepo": "xeonqq/SpeedyBirdie",
-      "starsSnapshot": 20,
-      "verifiedAt": "2026-12-04",
+      "starsSnapshot": 21,
+      "verifiedAt": "2026-12-07",
       "summary": "ESP8266 firmware and 3D-printable hardware for a DIY mobile-web-controlled badminton shuttlecock feeding machine."
     },
     {
@@ -220,8 +268,8 @@
       "pricingModel": "open-source",
       "license": "Apache-2.0",
       "githubRepo": "yo-WASSUP/Good-Badminton",
-      "starsSnapshot": 1206,
-      "verifiedAt": "2026-12-04",
+      "starsSnapshot": 1209,
+      "verifiedAt": "2026-12-07",
       "summary": "Open-source AI badminton Hawk-Eye analysis system combining shuttlecock tracking, court line geometry, and shot classification."
     },
     {
@@ -233,8 +281,8 @@
       "pricingModel": "open-source",
       "license": "MIT-style / Custom",
       "githubRepo": "qaz812345/TrackNetV3",
-      "starsSnapshot": 342,
-      "verifiedAt": "2026-12-04",
+      "starsSnapshot": 343,
+      "verifiedAt": "2026-12-07",
       "summary": "Official TrackNetV3 shuttlecock tracking model using background estimation frames, mixup augmentations, and trajectory rectification."
     },
     {
@@ -246,8 +294,8 @@
       "pricingModel": "open-source",
       "license": "MIT",
       "githubRepo": "Chang-Chia-Chi/TrackNet-Badminton-Tracking-tensorflow2",
-      "starsSnapshot": 258,
-      "verifiedAt": "2026-12-04",
+      "starsSnapshot": 259,
+      "verifiedAt": "2026-12-07",
       "summary": "Clean TensorFlow 2 TrackNetV2 badminton shuttlecock tracking repository widely referenced for fast broadcast heatmap inference."
     },
     {
@@ -259,9 +307,9 @@
       "pricingModel": "open-source",
       "license": "MIT",
       "githubRepo": "nttcom/WASB-SBDT",
-      "starsSnapshot": 213,
+      "starsSnapshot": 214,
       "year": 2023,
-      "verifiedAt": "2026-12-04",
+      "verifiedAt": "2026-12-07",
       "summary": "Official BMVC 2023 high-resolution sports ball/shuttlecock tracking baseline benchmarked explicitly on badminton alongside four ball sports."
     },
     {
@@ -286,8 +334,8 @@
       "pricingModel": "open-source",
       "license": "MIT",
       "githubRepo": "TrackNetV4/TrackNetV4",
-      "starsSnapshot": 119,
-      "verifiedAt": "2026-12-04",
+      "starsSnapshot": 120,
+      "verifiedAt": "2026-12-07",
       "summary": "Official TrackNetV4 codebase fusing learnable motion-attention maps with frame differencing for rapid blurred shuttlecocks."
     },
     {
@@ -299,8 +347,8 @@
       "pricingModel": "open-source",
       "license": "MIT",
       "githubRepo": "ToanNguyenKhanh/Badminton-Analysis",
-      "starsSnapshot": 68,
-      "verifiedAt": "2026-12-04",
+      "starsSnapshot": 69,
+      "verifiedAt": "2026-12-07",
       "summary": "MIT-licensed end-to-end badminton computer vision pipeline combining TrackNet shuttle detection and player tracking."
     },
     {
@@ -325,8 +373,8 @@
       "pricingModel": "open-source",
       "license": "MIT",
       "githubRepo": "ZSHYC/BadmintonTrackNet",
-      "starsSnapshot": 45,
-      "verifiedAt": "2026-12-04",
+      "starsSnapshot": 46,
+      "verifiedAt": "2026-12-07",
       "summary": "TrackNetV3-based badminton shuttle tracking and match event analysis workflow in PyTorch."
     },
     {
@@ -351,8 +399,8 @@
       "pricingModel": "open-source",
       "license": "MIT",
       "githubRepo": "adithyanraj03/CourtKeyNet",
-      "starsSnapshot": 10,
-      "verifiedAt": "2026-12-04",
+      "starsSnapshot": 11,
+      "verifiedAt": "2026-12-07",
       "summary": "MIT-licensed badminton court keypoint detector utilizing octave features, polar transform attention, and geometric consistency checks."
     },
     {
