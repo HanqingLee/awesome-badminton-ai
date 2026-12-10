@@ -10,7 +10,7 @@
 
 ## 빠른 탐색
 
-- [1. 소비자용 AI 배드민턴 앱 및 영상 분석 도구](#consumer-apps) (7)
+- [1. 소비자용 AI 배드민턴 앱 및 영상 분석 도구](#consumer-apps) (8)
 - [2. 스마트 코트, 셔틀콕 머신 및 오픈 하드웨어](#smart-courts-hardware) (10)
 - [3. 오픈소스 셔틀콕·코트 키포인트 추적(CV 모델 & 파이프라인)](#shuttlecock-tracking-cv) (13)
 - [4. 자세 분석, 타격 프레임 검출 및 전술 시뮬레이터](#pose-coaching-simulators) (12)
@@ -50,6 +50,7 @@
 | [OnForm](https://onform.com/) | `mobile-app` | freemium · Proprietary | — | Multi-sport video coaching app with skeleton overlays, slow-motion side-by-side swing comparison, auto-clipping, and coach messaging. |
 | [Kinovea](https://www.kinovea.org/) | `desktop-tool` | open-source · GPL-2.0 | — | Free open-source 2D biomechanics software used by badminton coaches for high-speed frame scrubbing, elbow/wrist angle markup, and chronometry. |
 | [Dartfish](https://www.dartfish.com/) | `desktop-tool` | commercial · Proprietary | — | Commercial video analysis and live tagging suite used by national badminton federations for stroke overlays and tactical playlists. |
+| [Rallysis](https://rallysis.asia/) | `mobile-app` | freemium · Proprietary | — | Offline iPhone badminton rally clipper that detects active rallies in full match videos on-device, supports 0.1s boundary trimming, and exports merged highlights. |
 
 <a id="smart-courts-hardware"></a>
 

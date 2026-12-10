@@ -2,8 +2,8 @@
 
 > Source-verified registry of badminton AI: shuttlecock tracking models, CoachAI & ShuttleSet datasets, landmark papers, smart shuttle launchers, and coaching apps.
 
-- Updated: 2026-12-07
-- Registry Count: 65 verified resources across 7 categories
+- Updated: 2026-12-10
+- Registry Count: 66 verified resources across 7 categories
 - Data & Docs License: CC BY 4.0
 - Schema, Scripts & Skill License: MIT
 
@@ -32,7 +32,7 @@
 - [Sister Repo: Spherely/awesome-tennis-ai](https://github.com/Spherely/awesome-tennis-ai)
 - [Sister Repo: Spherely/awesome-tennis-tactics](https://github.com/Spherely/awesome-tennis-tactics)
 
-## 1. Consumer AI Badminton Apps & Coaching Tools (7)
+## 1. Consumer AI Badminton Apps & Coaching Tools (8)
 - [Spherely](https://www.playspherely.com/badminton/app/) [freemium; Proprietary]: Cross-platform iOS and Android racket-sports video app for automatic rally dead-time editing, AI swing feedback, and training logs.
 - [GoSmash](https://gosmash.app/) [freemium; Proprietary]: Badminton match and training companion app designed for recording sessions, tracking stats, and reviewing rally highlights.
 - [SportsReflector](https://sportsreflector.com/) [freemium; Proprietary]: AI badminton motion and form feedback app analyzing player posture, stroke mechanics, and movement efficiency from court video.
@@ -40,6 +40,7 @@
 - [OnForm](https://onform.com/) [freemium; Proprietary]: Multi-sport video coaching app with skeleton overlays, slow-motion side-by-side swing comparison, auto-clipping, and coach messaging.
 - [Kinovea](https://www.kinovea.org/) [open-source; GPL-2.0]: Free open-source 2D biomechanics software used by badminton coaches for high-speed frame scrubbing, elbow/wrist angle markup, and chronometry.
 - [Dartfish](https://www.dartfish.com/) [commercial; Proprietary]: Commercial video analysis and live tagging suite used by national badminton federations for stroke overlays and tactical playlists.
+- [Rallysis](https://rallysis.asia/) [freemium; Proprietary]: Offline iPhone badminton rally clipper that detects active rallies in full match videos on-device, supports 0.1s boundary trimming, and exports merged highlights.
 
 ## 2. Smart Courts, Shuttle Launchers & Hardware Sensors (10)
 - [Hawk-Eye Innovations](https://www.hawkeyeinnovations.com/) [commercial; Proprietary]: High-frame-rate multi-camera optical tracking platform powering BWF Instant Review System line challenges and 3D shuttle replays.

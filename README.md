@@ -10,7 +10,7 @@
 
 ## Quick Navigation
 
-- [1. Consumer AI Badminton Apps & Coaching Tools](#consumer-apps) (7)
+- [1. Consumer AI Badminton Apps & Coaching Tools](#consumer-apps) (8)
 - [2. Smart Courts, Shuttle Launchers & Hardware Sensors](#smart-courts-hardware) (10)
 - [3. Open-Source Shuttlecock & Court Tracking (CV Models & Pipelines)](#shuttlecock-tracking-cv) (13)
 - [4. Pose Analysis, Hit Detection & Tactical Simulators](#pose-coaching-simulators) (12)
@@ -50,6 +50,7 @@ Mobile apps and desktop biomechanics tools for rally auto-editing, stroke scorin
 | [OnForm](https://onform.com/) | `mobile-app` | freemium · Proprietary | — | Multi-sport video coaching app with skeleton overlays, slow-motion side-by-side swing comparison, auto-clipping, and coach messaging. |
 | [Kinovea](https://www.kinovea.org/) | `desktop-tool` | open-source · GPL-2.0 | — | Free open-source 2D biomechanics software used by badminton coaches for high-speed frame scrubbing, elbow/wrist angle markup, and chronometry. |
 | [Dartfish](https://www.dartfish.com/) | `desktop-tool` | commercial · Proprietary | — | Commercial video analysis and live tagging suite used by national badminton federations for stroke overlays and tactical playlists. |
+| [Rallysis](https://rallysis.asia/) | `mobile-app` | freemium · Proprietary | — | Offline iPhone badminton rally clipper that detects active rallies in full match videos on-device, supports 0.1s boundary trimming, and exports merged highlights. |
 
 <a id="smart-courts-hardware"></a>
 

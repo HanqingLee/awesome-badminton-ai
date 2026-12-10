@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-10",
   "categories": [
     {
       "id": "consumer-apps",
@@ -142,6 +142,20 @@
       ],
       "verifiedAt": "2026-12-04",
       "summary": "Commercial video analysis and live tagging suite used by national badminton federations for stroke overlays and tactical playlists."
+    },
+    {
+      "id": "rallysis",
+      "name": "Rallysis",
+      "category": "consumer-apps",
+      "url": "https://rallysis.asia/",
+      "type": "mobile-app",
+      "pricingModel": "freemium",
+      "license": "Proprietary",
+      "platforms": [
+        "iOS"
+      ],
+      "verifiedAt": "2026-12-10",
+      "summary": "Offline iPhone badminton rally clipper that detects active rallies in full match videos on-device, supports 0.1s boundary trimming, and exports merged highlights."
     },
     {
       "id": "hawkeye-innovations",
