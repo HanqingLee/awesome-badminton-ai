@@ -50,7 +50,7 @@ Aplicaciones móviles y software de escritorio para edición automática de rall
 | [OnForm](https://onform.com/) | `mobile-app` | freemium · Proprietary | — | Multi-sport video coaching app with skeleton overlays, slow-motion side-by-side swing comparison, auto-clipping, and coach messaging. |
 | [Kinovea](https://www.kinovea.org/) | `desktop-tool` | open-source · GPL-2.0 | — | Free open-source 2D biomechanics software used by badminton coaches for high-speed frame scrubbing, elbow/wrist angle markup, and chronometry. |
 | [Dartfish](https://www.dartfish.com/) | `desktop-tool` | commercial · Proprietary | — | Commercial video analysis and live tagging suite used by national badminton federations for stroke overlays and tactical playlists. |
-| [Rallysis](https://rallysis.asia/) | `mobile-app` | freemium · Proprietary | — | Offline iPhone badminton rally clipper that detects active rallies in full match videos on-device, supports 0.1s boundary trimming, and exports merged highlights. |
+| [Rallysis](https://rallysis.asia/) | `mobile-app` | freemium · Proprietary | — | Offline iPhone badminton rally clipper & post-match review app (v1.1.0): detects active rallies on-device, supports 0.1s boundary trimming, merged highlight export, automatic court calibration, and singles 9-zone & doubles heatmaps. |
 
 <a id="smart-courts-hardware"></a>
 
